@@ -1,2 +1,9 @@
 .pio
 .vscode/*
+
+*.lck
+
+/BAT60JFILM/
+/ECE 362 Final Project-backups/
+_autosave-ECE 362 Final Project.kicad_pcb
+fp-lib-table
