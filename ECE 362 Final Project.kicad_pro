@@ -585,7 +585,7 @@
           "group_by": false,
           "label": "Exclude from Board",
           "name": "${EXCLUDE_FROM_BOARD}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
@@ -597,7 +597,7 @@
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -621,7 +621,7 @@
           "group_by": false,
           "label": "Purchase URL",
           "name": "Purchase URL",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -696,7 +696,7 @@
         "uuid": "732f6c74-4505-4461-be20-b35230b59ac3"
       }
     ],
-    "used_designators": "CR1,U1-9,L1-2,#PWR1-58,#PWR101-136,#PWR138-139,C1-36,J1-15,R1-36,SW1-4,PD1-2,Y1,KNOB1,FB1-2,D1,S1,BZ1",
+    "used_designators": "CR1,U1-9,L1-2,#PWR1-59,#PWR101-136,#PWR138-139,C1-36,J1-17,R1-36,SW1-4,PD1-2,Y1,KNOB1,FB1-2,D1,S1,BZ1",
     "variants": []
   },
   "sheets": [

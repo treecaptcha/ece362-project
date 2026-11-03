@@ -853,7 +853,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6e850cd2-8995-466a-a492-5e6c1878b435")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR038"
 			(at 156.21 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -913,7 +913,7 @@
 		(instances
 			(project "ECE 362 Final Project"
 				(path "/732f6c74-4505-4461-be20-b35230b59ac3/21825bb9-855d-45af-897c-06fd15edd6d5"
-					(reference "#PWR039")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -931,7 +931,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "88274f42-9682-4ddb-9689-ce1470864477")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR037"
 			(at 152.4 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -992,7 +992,7 @@
 		(instances
 			(project "ECE 362 Final Project"
 				(path "/732f6c74-4505-4461-be20-b35230b59ac3/21825bb9-855d-45af-897c-06fd15edd6d5"
-					(reference "#PWR038")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -1010,7 +1010,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd634a38-5a4a-47cf-949c-a34d717eb503")
-		(property "Reference" "J14"
+		(property "Reference" "J12"
 			(at 142.875 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1090,7 +1090,7 @@
 		(instances
 			(project "ECE 362 Final Project"
 				(path "/732f6c74-4505-4461-be20-b35230b59ac3/21825bb9-855d-45af-897c-06fd15edd6d5"
-					(reference "J14")
+					(reference "J12")
 					(unit 1)
 				)
 			)
