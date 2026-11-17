@@ -17,6 +17,7 @@ void setScreenValue(double num);
 void setScreenBatteryAmount(int num);
 
 /**
+ *
  * Set the is-charging indicator
  */
 void setScreenIsCharging(int num);

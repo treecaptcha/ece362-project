@@ -1,13 +1,18 @@
 #include <stdio.h>
 #include "pico/stdlib.h"
 #include "bms.h"
-
+#include "voltmeter.h"
+#include "screen.h"
 
 void powerDown(){
   // set sensors to low power mode
+  voltmeterPowerDown();
+  ammeterPowerUp();
   // set BMS to low power mode
+  bmsPowerDown();
   // configure switches to power up 
 }
+
 
 int main(){
   

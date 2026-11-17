@@ -1,6 +1,6 @@
 
 
-void bms_fetch();
+void bmsFetch();
 /**
  * @return - charge amount
  * 
@@ -10,6 +10,8 @@ void bms_fetch();
  * 
  * 2 - high
  */
-int  bms_get_charge();
-int  bms_is_charging();
-int  bms_is_plugged_in();
+int  bmsGetCharge();
+int  bmsIsCharging();
+int  bmsIsPluggedIn();
+void bmsPowerDown();
+void bmsPowerUp();

@@ -1,8 +1,20 @@
 #include "bms.h"
-void bms_fetch(){
+void bmsFetch(){
   
 }
 
-int bms_get_charge(){
+int bmsGetCharge(){
 
+}
+int  bmsIsCharging(){
+
+}
+int  bmsIsPluggedIn(){
+
+}
+void bmsPowerDown(){
+
+}
+void bmsPowerUp(){
+  
 }
