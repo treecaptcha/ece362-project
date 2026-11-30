@@ -1,0 +1,15 @@
+cmake_minimum_required(VERSION 3.16)
+project(ECE362LogicAnalyzer LANGUAGES CXX)
+
+find_package(Qt6 REQUIRED COMPONENTS Widgets Concurrent)
+find_path(VISA_INCLUDE_DIR NAMES visa.h PATH_SUFFIXES ni-visa)
+find_library(VISA_LIBRARY NAMES visa visa64 visa32)
+if(NOT VISA_INCLUDE_DIR OR NOT VISA_LIBRARY)
+    message(FATAL_ERROR "NI-VISA development files are required. Set VISA_INCLUDE_DIR and VISA_LIBRARY if needed.")
+endif()
+
+add_executable(ece362-analyzer main.cpp scope_view.cpp visa_client.cpp)
+qt_add_resources(ece362-analyzer app_icon PREFIX "/" FILES icon.png)
+target_compile_features(ece362-analyzer PRIVATE cxx_std_17)
+target_include_directories(ece362-analyzer PRIVATE "${VISA_INCLUDE_DIR}")
+target_link_libraries(ece362-analyzer PRIVATE Qt6::Widgets Qt6::Concurrent "${VISA_LIBRARY}")

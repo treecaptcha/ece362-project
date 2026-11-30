@@ -9,7 +9,6 @@
  * CMake libs: pico_stdlib hardware_spi hardware_gpio
  */
 
-#define SCREEN_DEMO
 
 #include "screen.h"
 
